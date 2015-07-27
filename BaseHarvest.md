@@ -1,5 +1,9 @@
 The Base Harvest extension generally follows the behavior of the harvest module as described in Gustafson et al. (2000)
 
+## Custodian
+
+Eric Gustafson
+
 ## Roadmap
 
 Future versions
