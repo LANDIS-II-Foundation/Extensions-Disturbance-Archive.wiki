@@ -1,5 +1,9 @@
 The Biomass Harvest extension is derived from the Base Harvest extension but also supports the partial thinning of cohorts. The Biomass Harvest Extension is only compatible with succession extensions that use the same cohort type, in this case cohorts with species, age, and aboveground biomass data.
 
+## Custodian
+
+Eric Gustafson
+
 ## Roadmap
 
 Future versions
