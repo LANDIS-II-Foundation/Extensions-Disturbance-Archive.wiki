@@ -15,3 +15,7 @@ Version 3.0 (alpha 1) -- August 2015
 * Updated the project to use the new multi-file staging scripts in SDK v6 release 6.
 * Resolution for GoogleCode Issue-26 (patch-cutting)
 * Use NuGet package manager for libraries
+* Updates to User Guide
+    * Added documentation for PreSalvage and %Stands options
+    * Added documentation for Patch-cutting priority
+    * Edits from extension owner (Eric G.) from January 2015
