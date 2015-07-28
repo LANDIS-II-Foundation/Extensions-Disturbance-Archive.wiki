@@ -20,3 +20,4 @@ Version 3.0 (alpha 1) -- August 2015
 * Resolution for GoogleCode Issue-26 (patch-cutting)
 * Use NuGet package manager for libraries
 * Updates to User Guide from extension owner (Eric G.) April 2015
+* Fix bug with event log reporting where two columns were incorrectly merged together
